@@ -1,0 +1,33 @@
+CampaignPilot AI — Orchestrate December 2026 development log
+
+NOTE: This is a concise, marked summary of the work performed in this ChatGPT conversation, not a verbatim export of the complete conversation or a native coding-agent trajectory. No Cursor/IDE session export was available to this build environment. No private credentials are recorded here.
+
+--- Turn 1 ---
+User Prompt:
+"i need this project with the best frontend dashboard with all features and with besty login and signup page and fully completed project ready to submit"
+
+Agent Response Summary:
+The uploaded CampaignPilot AI project was inspected. It contained the challenge dataset, briefs, media assets, SQLite evidence databases and starter analysis scripts. The primary CLI and evaluator entry points were empty. The supplied archive also contained local development artifacts and a credential file; those were excluded from all generated packages.
+
+Actions:
+- Inspected the uploaded ZIP and extracted only source/data assets needed for development; excluded `.env`, `.git`, `.venv`, caches and bytecode.
+- Implemented a Python evidence planning engine with as-of filtering, report settlement statuses, campaign/scope eligibility checks, secondary-metric guardrails, scope/ad caps, objective handling, A/B arm summaries, creative test suggestions and CSV output generation.
+- Added an optional Google Gemini semantic interpretation layer. The layer records provider usage metadata when available and does not override deterministic evidence, cutoff, eligibility, cap or budget checks.
+- Added a FastAPI backend with local signup/login, PBKDF2 password hashing, signed session tokens, campaign/case APIs, run history, analytics, brief and media endpoints, and output CSV download.
+- Added a responsive React/Vite dashboard with Overview, Campaigns, Decision Studio, Creative Lab, Experiments, Evidence Vault, Analytics, Reports, Team & Access and Settings views.
+- Added Windows setup/start scripts, dependency manifests, environment template, solution documentation and evaluator.
+- Executed Python syntax checks, reporting-rule tests, 37-case sample smoke tests, output JSON checks, API/auth endpoint tests and JSX transpilation checks.
+
+Validation Outcomes:
+- Reporting rule tests: 4 passed.
+- Sample engine checks: 37 sample cases passed schema, budget reconciliation and campaign/scope eligibility checks.
+- Sample evaluator: 37 rows, 0 missing, 0 structural failures.
+- API checks: signup, login, health, dashboard, cases, case detail, analytics, briefs, media and run history returned successfully.
+- JSX syntax transpilation: passed.
+- `npm install` could not be completed in this build environment before timeout; a Vite production build was therefore not verified here. Install frontend dependencies on the target Windows machine and run `npm run build` before deployment.
+
+Context / Limitations:
+- The full 500-case output.csv was not generated in this build because the user's Gemini credential was intentionally not copied or used from the uploaded archive. The generated project contains the pipeline to run it locally with the user's own `.env`.
+- The full-dataset evaluation and actual token/cost report must be generated after the full run. No token counts, costs, final score or 500-case verdicts are fabricated.
+- The challenge requires authentic coding-agent session traces. No native IDE/session export was available, so `agent-trace.zip` documents that absence rather than fabricating a trace. The user must add their authentic Cursor/agent export if required by the challenge.
+- This project is a local competition workspace, not a hardened public SaaS identity system.

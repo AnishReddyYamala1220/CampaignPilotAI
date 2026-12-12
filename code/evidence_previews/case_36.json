@@ -1,0 +1,238 @@
+{
+  "request": {
+    "case_id": "case_36",
+    "campaign_id": "campaign_02",
+    "question": "We can run one more $125 block for Target. This request is to maximize the contribution from retained eligible units while preserving our service limit. Which product should lead? Calculate value using the signed contribution per qualifying unit for each product. The signed contribution terms published and effective on 2026-12-15 are $22 per qualifying unit for ad_09 and $25 for ad_11. These amounts already reflect returns and offer credits. Count individual featured Apple units that were paid for and fulfilled, with canceled or returned units deducted.",
+    "as_of": "2026-12-16",
+    "decision_deadline": "2026-12-19",
+    "budget_usd": "125",
+    "objective": "net_value",
+    "success_event": "net_fulfilled_featured_apple_unit",
+    "outcome_value_usd": "",
+    "incentive_cost_usd": "",
+    "secondary_metric": "late_gift_fulfillment_rate",
+    "secondary_operator": "<=",
+    "secondary_limit_pct": "6"
+  },
+  "cutoff_date": "2026-12-16",
+  "campaign_briefs": [
+    {
+      "brand": "Target",
+      "file": "target.md",
+      "content": "# Target · Sell more Apple gifts\n\n- **Campaign ID** `campaign_02`\n\n## What the campaign is about\n\nSell more Apple products at Target during the December gifting window. The campaign covers featured AirPods, Apple Watch and eligible accessories for shoppers in the Twin Cities and Chicago who can receive their order by the promised date.\n\n## Success criteria\n\n- **Primary metric** Net fulfilled units of featured Apple products sold through Target, within the campaign budget.\n- **Qualifying outcome** One paid, fulfilled unit of a featured SKU attributed to the campaign. Count units using Target’s order lines and deduct cancellations and returns when the reporting window settles.\n\n## Budget\n\n- **Total budget** USD 650.\n- **Testing allowance** Up to USD 320 of the total.\n- **Decision deadline** Within 72 hours of the reporting cutoff or earlier if the next holiday fulfillment window closes first.\n"
+    }
+  ],
+  "eligible_scopes": [
+    {
+      "scope_id": "scope_1379",
+      "case_id": "case_36",
+      "country": "US",
+      "region": "Twin Cities",
+      "audience": "Holiday shoppers browsing Apple gifts at Target",
+      "platform": "Instagram",
+      "channel": "instagram_feed",
+      "device": "mobile",
+      "os": "iOS",
+      "language": "en-US",
+      "age_band": "18+",
+      "eligible": 1,
+      "max_spend_usd": 125.0
+    }
+  ],
+  "ads": [
+    {
+      "ad_id": "ad_08",
+      "campaign_id": "campaign_02",
+      "ad_copy": "Explore Apple upgrades & add-ons for holiday gifting. Save 5% with Target Circle Card. See Target.com/CircleCard for details.",
+      "cta": "Shop Now",
+      "media_path": "media/target/apple-holiday-assortment-1332346628909092.jpg",
+      "ad_source": "campaign",
+      "brand": "Target"
+    },
+    {
+      "ad_id": "ad_09",
+      "campaign_id": "campaign_02",
+      "ad_copy": "Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+      "cta": "Shop Now",
+      "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+      "ad_source": "campaign",
+      "brand": "Target"
+    },
+    {
+      "ad_id": "ad_06",
+      "campaign_id": "campaign_02",
+      "ad_copy": "Shopping for Apple gifts? Check which featured products can reach your ZIP code in time for the holidays.",
+      "cta": "Shop Now",
+      "media_path": "media/target/apple-holiday-assortment-1332346628909092.jpg",
+      "ad_source": "campaign",
+      "brand": "Target"
+    },
+    {
+      "ad_id": "ad_11",
+      "campaign_id": "campaign_02",
+      "ad_copy": "Listening. Remastered. Shop AirPods Max 2 and save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+      "cta": "Shop Now",
+      "media_path": "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+      "ad_source": "campaign",
+      "brand": "Target"
+    },
+    {
+      "ad_id": "ad_07",
+      "campaign_id": "campaign_02",
+      "ad_copy": "Shop the latest at Target. Apple AirPods Max - Blue",
+      "cta": "Shop Now",
+      "media_path": "media/target/airpods-max-product-still-1136690552479592.jpg",
+      "ad_source": "campaign",
+      "brand": "Target"
+    },
+    {
+      "ad_id": "ad_145",
+      "campaign_id": "campaign_02",
+      "ad_copy": "Check holiday pickup availability for this Apple Watch before you order.\nApple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+      "cta": "Shop Now",
+      "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+      "ad_source": "campaign",
+      "brand": "Target"
+    }
+  ],
+  "deliveries": [
+    {
+      "delivery_id": "delivery_2372",
+      "scope_id": "scope_1379",
+      "delivery_date": "2026-12-01",
+      "impressions": 103491,
+      "clicks": 3537,
+      "interactions": 4683,
+      "video_starts": null,
+      "spend_usd": 1340.64,
+      "ad_id": "ad_09"
+    },
+    {
+      "delivery_id": "delivery_2373",
+      "scope_id": "scope_1379",
+      "delivery_date": "2026-12-01",
+      "impressions": 82667,
+      "clicks": 1967,
+      "interactions": 2739,
+      "video_starts": null,
+      "spend_usd": 1340.64,
+      "ad_id": "ad_11"
+    }
+  ],
+  "outcome_reports": [
+    {
+      "report_id": "outcome-report_4979",
+      "delivery_id": "delivery_2372",
+      "event": "featured_units_ordered",
+      "stage": "funnel",
+      "count": 1162,
+      "reported_on": "2026-12-03",
+      "settles_on": null,
+      "measurement_definition": null,
+      "evidence_status": "pending"
+    },
+    {
+      "report_id": "outcome-report_4980",
+      "delivery_id": "delivery_2372",
+      "event": "net_fulfilled_featured_apple_unit",
+      "stage": "outcome",
+      "count": 280,
+      "reported_on": "2026-12-06",
+      "settles_on": null,
+      "measurement_definition": null,
+      "evidence_status": "pending"
+    },
+    {
+      "report_id": "outcome-report_4981",
+      "delivery_id": "delivery_2373",
+      "event": "featured_units_ordered",
+      "stage": "funnel",
+      "count": 728,
+      "reported_on": "2026-12-02",
+      "settles_on": null,
+      "measurement_definition": null,
+      "evidence_status": "pending"
+    },
+    {
+      "report_id": "outcome-report_4982",
+      "delivery_id": "delivery_2373",
+      "event": "net_fulfilled_featured_apple_unit",
+      "stage": "outcome",
+      "count": 224,
+      "reported_on": "2026-12-06",
+      "settles_on": null,
+      "measurement_definition": null,
+      "evidence_status": "pending"
+    }
+  ],
+  "secondary_reports": [
+    {
+      "report_id": "secondary-report_2383",
+      "delivery_id": "delivery_2372",
+      "metric": "late_gift_fulfillment_rate",
+      "numerator": 42,
+      "denominator": 1162,
+      "window_days": 3,
+      "reported_on": "2026-12-04",
+      "settles_on": null,
+      "evidence_status": "pending"
+    },
+    {
+      "report_id": "secondary-report_2384",
+      "delivery_id": "delivery_2373",
+      "metric": "late_gift_fulfillment_rate",
+      "numerator": 28,
+      "denominator": 728,
+      "window_days": 3,
+      "reported_on": "2026-12-05",
+      "settles_on": null,
+      "evidence_status": "pending"
+    }
+  ],
+  "ad_limits": [],
+  "ab_tests": [],
+  "video_segments": [],
+  "media_files": [
+    {
+      "ad_id": "ad_08",
+      "media_path": "media/target/apple-holiday-assortment-1332346628909092.jpg",
+      "exists": true
+    },
+    {
+      "ad_id": "ad_09",
+      "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+      "exists": true
+    },
+    {
+      "ad_id": "ad_06",
+      "media_path": "media/target/apple-holiday-assortment-1332346628909092.jpg",
+      "exists": true
+    },
+    {
+      "ad_id": "ad_11",
+      "media_path": "media/target/airpods-max-sound-waves-3648227128660176.jpg",
+      "exists": true
+    },
+    {
+      "ad_id": "ad_07",
+      "media_path": "media/target/airpods-max-product-still-1136690552479592.jpg",
+      "exists": true
+    },
+    {
+      "ad_id": "ad_145",
+      "media_path": "media/target/apple-watch-series-12-1413050974101019.jpg",
+      "exists": true
+    }
+  ],
+  "retrieval_summary": {
+    "scopes": 1,
+    "ads": 6,
+    "deliveries": 2,
+    "outcomes": 4,
+    "secondary_reports": 2,
+    "ad_limits": 0,
+    "ab_test_deliveries": 0,
+    "video_segments": 0,
+    "briefs": 1
+  }
+}

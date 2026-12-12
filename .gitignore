@@ -1,0 +1,17 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.git/
+node_modules/
+frontend/node_modules/
+frontend/dist/
+*.sqlite
+output.csv
+output.dev.csv
+output.sample.csv
+code/evaluation/llm_usage.jsonl
+code/evaluation/llm_errors.log
+*.log
+.DS_Store
