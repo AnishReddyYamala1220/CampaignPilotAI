@@ -13,7 +13,17 @@ ROOT=Path(__file__).resolve().parent.parent;sys.path.insert(0,str(Path(__file__)
 from agent import load_requests,load_cache,build_plan,generate_all,DATA
 load_dotenv(ROOT/'.env');APP_DB=ROOT/'campaignpilot_app.sqlite';SECRET=os.getenv('CAMPAIGNPILOT_SESSION_SECRET','local-campaignpilot-change-this-secret')
 app=FastAPI(title='CampaignPilot AI API',version='1.0.0')
-app.add_middleware(CORSMiddleware,allow_origins=['http://localhost:5173','http://127.0.0.1:5173'],allow_credentials=True,allow_methods=['*'],allow_headers=['*'])
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=[
+        "http://localhost:5173",
+        "http://127.0.0.1:5173",
+        "https://YOUR-FRONTEND.vercel.app"
+    ],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"]
+)
 class Credentials(BaseModel):
  name:Optional[str]=None;email:str;password:str=Field(min_length=8,max_length=128)
 class RunRequest(BaseModel):
