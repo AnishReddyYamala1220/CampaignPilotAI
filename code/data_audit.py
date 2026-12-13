@@ -1,10 +1,10 @@
-
 import csv
 import sqlite3
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATASET = ROOT / "dataset"
+
 
 def inspect_csv(path):
     print(f"\nCSV: {path.name}")
@@ -16,6 +16,7 @@ def inspect_csv(path):
         if rows:
             print("First record:", rows[0])
 
+
 def inspect_database(path):
     print(f"\nDATABASE: {path.name}")
     connection = sqlite3.connect(path)
@@ -26,19 +27,16 @@ def inspect_database(path):
     ).fetchall()
 
     for (table,) in tables:
-        columns = cursor.execute(
-            f'PRAGMA table_info("{table}")'
-        ).fetchall()
+        columns = cursor.execute(f'PRAGMA table_info("{table}")').fetchall()
 
-        count = cursor.execute(
-            f'SELECT COUNT(*) FROM "{table}"'
-        ).fetchone()[0]
+        count = cursor.execute(f'SELECT COUNT(*) FROM "{table}"').fetchone()[0]
 
         print(f"\nTable: {table}")
         print("Rows:", count)
         print("Columns:", [column[1] for column in columns])
 
     connection.close()
+
 
 def main():
     print("=" * 65)
@@ -49,7 +47,7 @@ def main():
         "marketing_requests.csv",
         "sample_marketing_requests.csv",
         "sample_output.csv",
-        "output.csv"
+        "output.csv",
     ]
 
     for name in required_csv:
@@ -63,15 +61,13 @@ def main():
         inspect_database(path)
 
     briefs = list((DATASET / "campaign_briefs").glob("*.md"))
-    media = [
-        path for path in (DATASET / "media").rglob("*")
-        if path.is_file()
-    ]
+    media = [path for path in (DATASET / "media").rglob("*") if path.is_file()]
 
     print("\nCAMPAIGN BRIEFS:", len(briefs))
     print("MEDIA FILES:", len(media))
 
     print("\nDATA AUDIT COMPLETED")
+
 
 if __name__ == "__main__":
     main()

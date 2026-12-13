@@ -15,11 +15,11 @@ You're helping the agency make that call across **30 client campaigns**. A campa
 
 Join the delivery report to the ad catalog using `ad_id`. The catalog’s `ad_source` identifies campaign and peer ads. Use each delivery ID to match the ad with its own performance reports. Follow the available numbers from the first interaction to the client’s qualifying outcome. Inspect the text, image, or video when a creative detail could affect what you fund or test.
 
-| | What it means | Examples |
-| --- | --- | --- |
-| **Delivery dimensions** | Where, when, and to whom the ad ran | Country, region, language, age band, platform, placement, date, or device environment such as iOS, Android, or web |
-| **Creative tags** | Labels for specific things people saw or heard | A person, object, or background in an image, a video's opening scene, story, or audio, or a headline, offer, or call to action in the copy |
-| **Performance metrics** | What happened at each step | Impressions, clicks, click-through rate, starts, confirmed outcomes, cost per confirmed outcome, or return rate |
+|                         | What it means                                  | Examples                                                                                                                                   |
+| ----------------------- | ---------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Delivery dimensions** | Where, when, and to whom the ad ran            | Country, region, language, age band, platform, placement, date, or device environment such as iOS, Android, or web                         |
+| **Creative tags**       | Labels for specific things people saw or heard | A person, object, or background in an image, a video's opening scene, story, or audio, or a headline, offer, or call to action in the copy |
+| **Performance metrics** | What happened at each step                     | Impressions, clicks, click-through rate, starts, confirmed outcomes, cost per confirmed outcome, or return rate                            |
 
 Use delivery dimensions to decide **where to invest**. Use creative tags to decide **what to keep or test next**. A call to action such as “Order now” is part of the creative. How many people clicked it is a metric. Judge both kinds of comparison against the client’s primary metric and secondary limit.
 
@@ -49,22 +49,21 @@ When a request asks for a new creative, give the client a brief they could use t
 
 ## Files Provided
 
-| File | Contents |
-| --- | --- |
-| [`marketing_requests.csv`](dataset/marketing_requests.csv) | 500 scored marketing requests |
-| [`sample_marketing_requests.csv`](dataset/sample_marketing_requests.csv) | 37 sample marketing requests |
-| [`sample_output.csv`](dataset/sample_output.csv) | One worked plan per sample question, using the `output.csv` columns |
-| [`output.csv`](dataset/output.csv) | Submission header |
-| [Campaign briefs](dataset/campaign_briefs/) | Campaign goal, target audience, qualifying outcome, budget and deadline |
-| [`case_scopes.sqlite`](dataset/case_scopes.sqlite) | Client and peer markets, audiences, and placements. Client scopes carry eligibility and spend limits. |
-| [`ad_limits.sqlite`](dataset/ad_limits.sqlite) | Ad-specific spend or fulfillment limits |
-| [`ads.sqlite`](dataset/ads.sqlite) and [`media/`](dataset/media/) | Client and competitor creatives, with the relevant client campaign ID and media paths |
-| [`delivery_report.sqlite`](dataset/delivery_report.sqlite) | Client and peer ad IDs, impressions, engagement, and spend by delivery segment |
-| [`outcome_reports.sqlite`](dataset/outcome_reports.sqlite) | Client and peer funnel and outcome snapshots, publication dates, and measurement definitions |
-| [`secondary_reports.sqlite`](dataset/secondary_reports.sqlite) | Client and peer secondary metrics with underlying counts and review windows |
-| [`ab_tests.sqlite`](dataset/ab_tests.sqlite) | Completed comparison designs and the delivery records assigned to each arm |
-| [`video_segment_metrics.sqlite`](dataset/video_segment_metrics.sqlite) | Timestamp ranges and engagement counts for selected video deliveries |
-
+| File                                                                     | Contents                                                                                              |
+| ------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------- |
+| [`marketing_requests.csv`](dataset/marketing_requests.csv)               | 500 scored marketing requests                                                                         |
+| [`sample_marketing_requests.csv`](dataset/sample_marketing_requests.csv) | 37 sample marketing requests                                                                          |
+| [`sample_output.csv`](dataset/sample_output.csv)                         | One worked plan per sample question, using the `output.csv` columns                                   |
+| [`output.csv`](dataset/output.csv)                                       | Submission header                                                                                     |
+| [Campaign briefs](dataset/campaign_briefs/)                              | Campaign goal, target audience, qualifying outcome, budget and deadline                               |
+| [`case_scopes.sqlite`](dataset/case_scopes.sqlite)                       | Client and peer markets, audiences, and placements. Client scopes carry eligibility and spend limits. |
+| [`ad_limits.sqlite`](dataset/ad_limits.sqlite)                           | Ad-specific spend or fulfillment limits                                                               |
+| [`ads.sqlite`](dataset/ads.sqlite) and [`media/`](dataset/media/)        | Client and competitor creatives, with the relevant client campaign ID and media paths                 |
+| [`delivery_report.sqlite`](dataset/delivery_report.sqlite)               | Client and peer ad IDs, impressions, engagement, and spend by delivery segment                        |
+| [`outcome_reports.sqlite`](dataset/outcome_reports.sqlite)               | Client and peer funnel and outcome snapshots, publication dates, and measurement definitions          |
+| [`secondary_reports.sqlite`](dataset/secondary_reports.sqlite)           | Client and peer secondary metrics with underlying counts and review windows                           |
+| [`ab_tests.sqlite`](dataset/ab_tests.sqlite)                             | Completed comparison designs and the delivery records assigned to each arm                            |
+| [`video_segment_metrics.sqlite`](dataset/video_segment_metrics.sqlite)   | Timestamp ranges and engagement counts for selected video deliveries                                  |
 
 ## Input
 
@@ -74,16 +73,16 @@ Write one plan per row in `marketing_requests.csv`. Use `case_id` to find the ca
 
 ### `output.csv`
 
-| Column | Meaning |
-| --- | --- |
-| `case_id` | The ID of the scored request in `marketing_requests.csv`. |
-| `allocations_json` | The ad ID, scope ID, and USD amount for each funded placement. |
-| `unallocated_budget_usd` | The budget left after the recommended allocations. |
-| `decision_metrics_json` | The primary and secondary metrics that support the plan, including their status and the secondary limit check. |
-| `creative_recommendations_json` | What to keep, edit, or make, with the creative element and the evidence behind the recommendation. |
-| `comparisons_json` | Completed test findings or proposed A/B designs. State the arms, what changes, and what stays fixed. |
-| `evidence_refs_json` | Source IDs for the reports, comparisons, or creatives used, with a note on what each source supports. |
-| `rationale` | A brief explanation of how the plan fits the client's goal, budget, and secondary metric limit. |
+| Column                          | Meaning                                                                                                        |
+| ------------------------------- | -------------------------------------------------------------------------------------------------------------- |
+| `case_id`                       | The ID of the scored request in `marketing_requests.csv`.                                                      |
+| `allocations_json`              | The ad ID, scope ID, and USD amount for each funded placement.                                                 |
+| `unallocated_budget_usd`        | The budget left after the recommended allocations.                                                             |
+| `decision_metrics_json`         | The primary and secondary metrics that support the plan, including their status and the secondary limit check. |
+| `creative_recommendations_json` | What to keep, edit, or make, with the creative element and the evidence behind the recommendation.             |
+| `comparisons_json`              | Completed test findings or proposed A/B designs. State the arms, what changes, and what stays fixed.           |
+| `evidence_refs_json`            | Source IDs for the reports, comparisons, or creatives used, with a note on what each source supports.          |
+| `rationale`                     | A brief explanation of how the plan fits the client's goal, budget, and secondary metric limit.                |
 
 Write each `_json` cell as an array of objects. Use `[]` when there are no entries. Add forecasts, uncertainty bounds, or test feasibility fields when the request calls for them. The [JSON field guide](dataset/output_json.md) gives one example per column.
 

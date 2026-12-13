@@ -8,7 +8,11 @@ For each placement you’d fund, give the ad variant ID, the scope, and the amou
 
 ```json
 [
-  {"ad_variant_id": "ad_12", "scope": {"scope_id": "scope_110"}, "allocation_usd": 55}
+  {
+    "ad_variant_id": "ad_12",
+    "scope": { "scope_id": "scope_110" },
+    "allocation_usd": 55
+  }
 ]
 ```
 
@@ -28,8 +32,13 @@ For the secondary metric, give the `operator` and `limit`. Set `meets_limit` to 
 [
   {
     "ad_variant_id": "ad_12",
-    "scope": {"scope_id": "scope_110"},
-    "primary": {"name": "cost_per_outcome", "value": 9, "unit": "USD", "status": "confirmed"},
+    "scope": { "scope_id": "scope_110" },
+    "primary": {
+      "name": "cost_per_outcome",
+      "value": 9,
+      "unit": "USD",
+      "status": "confirmed"
+    },
     "secondary": {
       "name": "seven_day_uninstall_rate",
       "value": 4,
@@ -103,6 +112,9 @@ Use `source_id` for the record you relied on and `detail` for the claim it suppo
 
 ```json
 [
-  {"source_id": "secondary-report_02", "detail": "Boston text had one uninstall across 25 reviewed installs."}
+  {
+    "source_id": "secondary-report_02",
+    "detail": "Boston text had one uninstall across 25 reviewed installs."
+  }
 ]
 ```

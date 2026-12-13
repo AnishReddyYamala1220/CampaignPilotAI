@@ -1,4 +1,3 @@
-
 import os
 from dotenv import load_dotenv
 from google import genai
@@ -14,8 +13,7 @@ if not api_key:
 client = genai.Client(api_key=api_key)
 
 response = client.models.generate_content(
-    model=model,
-    contents="Reply with exactly: CampaignPilot AI connection successful."
+    model=model, contents="Reply with exactly: CampaignPilot AI connection successful."
 )
 
 print(response.text)

@@ -48,11 +48,11 @@ Leave `auth.json`, `config.toml`, and the rest of the Codex application director
 
 Find the conversation in the `brain/` directory for the Antigravity surface you used. Typical paths on macOS and Linux are:
 
-| Surface | Conversation directory |
-| --- | --- |
-| App | `~/.gemini/antigravity/brain/<conversation-id>/` |
-| CLI | `~/.gemini/antigravity-cli/brain/<conversation-id>/` |
-| IDE | `~/.gemini/antigravity-ide/brain/<conversation-id>/` |
+| Surface | Conversation directory                               |
+| ------- | ---------------------------------------------------- |
+| App     | `~/.gemini/antigravity/brain/<conversation-id>/`     |
+| CLI     | `~/.gemini/antigravity-cli/brain/<conversation-id>/` |
+| IDE     | `~/.gemini/antigravity-ide/brain/<conversation-id>/` |
 
 On Windows, look under the corresponding `%USERPROFILE%\.gemini\` path. In the relevant conversation folder, find `.system_generated/logs/transcript.jsonl`. Stage it with any relevant conversation files under `agent-trace/antigravity/<conversation-id>/`, preserving the paths within that conversation. Inspect any related screenshots and attachments before including them.
 

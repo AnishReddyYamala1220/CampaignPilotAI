@@ -1,4 +1,3 @@
-
 import csv
 import sqlite3
 from pathlib import Path
@@ -6,6 +5,7 @@ from collections import Counter
 
 ROOT = Path(__file__).resolve().parent.parent
 DATASET = ROOT / "dataset"
+
 
 def inspect_reports(database, table):
     with sqlite3.connect(DATASET / database) as con:
@@ -16,17 +16,22 @@ def inspect_reports(database, table):
     print("Total records:", len(rows))
 
     settlement = Counter(
-        "missing" if row["settles_on"] is None else "present"
-        for row in rows
+        "missing" if row["settles_on"] is None else "present" for row in rows
     )
     print("Settlement dates:", dict(settlement))
 
     print("\nRecent records:")
     for row in rows:
-        if row["delivery_id"] in ("delivery_01", "delivery_02",
-                                  "delivery_03", "delivery_04",
-                                  "delivery_2372", "delivery_2373"):
+        if row["delivery_id"] in (
+            "delivery_01",
+            "delivery_02",
+            "delivery_03",
+            "delivery_04",
+            "delivery_2372",
+            "delivery_2373",
+        ):
             print(dict(row))
+
 
 def inspect_sample():
     print("\n--- SAMPLE OUTPUT: case_01 ---")
@@ -40,6 +45,7 @@ def inspect_sample():
                 return
 
     print("case_01 not found")
+
 
 inspect_reports("outcome_reports.sqlite", "outcome_reports")
 inspect_reports("secondary_reports.sqlite", "secondary_reports")
